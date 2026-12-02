@@ -1,0 +1,10 @@
+services:
+  calculadora:
+    build: .
+    image: calculadora-cientifica:latest
+    ports:
+      - "8000:8000"
+    environment:
+      - HISTORY_LIMIT=50
+      - CORS_ORIGINS=*
+    restart: unless-stopped
